@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+.hm{
+    font-size: 40px;
+    background-color: aqua;
+    height: 400px;
+    width: 400px;
+    justify-content: center;
+
+}
+
+.hmin{
+     font-size: 40px;
+    background-color: grey;
+    height: 400px;
+    width: 400px;
+    justify-content: center;
+   text-align: center;
+}
+
+.ab{
+    font-size: 40px;
+    background-color: red;
+    justify-content: center;
+    height: 400px;
+    width: 400px;
+}
+
+.abin{
+     font-size: 40px;
+    background-color: grey;
+    height: 400px;
+    width: 400px;
+    justify-content: center;
+    text-align: center;
+}
+.sk{
+    font-size: 40px;
+    background-color:green;
+    justify-content: center;
+    height: 400px;
+    width: 400px;
+    
+}
+
+.skin{
+     font-size: 40px;
+    background-color: grey;
+    height: 400px;
+    width: 400px;
+    justify-content: center;
+    text-align: center;
+     
+}
+
+.pr{
+    font-size: 40px;
+    background-color:blue;
+    justify-content: center;
+    height: 400px;
+    width: 400px;
+}
+
+.prin{
+       font-size: 40px;
+    background-color: grey;
+    height: 400px;
+    width: 400px;
+    justify-content: center;
+    text-align: center;
+}
